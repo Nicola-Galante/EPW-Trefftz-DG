@@ -2,7 +2,7 @@
 
 <table align="right" width="250px">
   <tr><td>
-    <img src="/ureal.pdf" width="250px"><br>
+    <img src="ureal.png" width="250px">
     <sub>Image by <a href="https://github.com/EmileParolin"><em>Emile Parolin</em></a></sub>
   </td></tr>
 </table>
