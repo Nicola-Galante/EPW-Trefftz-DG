@@ -5,7 +5,8 @@
 This repository contains the code accompanying [this paper]([link]).
 It can be used to reproduce the numerical experiments,
 which use evanescent plane waves to obtain stable and accurate
-Trefftz-DG approximations of Helmholtz solutions, and the corresponding figures.
+Trefftz-DG approximations of Helmholtz solutions, and the corresponding figures.\
+(Figure on the right by [*Emile Parolin*](https://github.com/EmileParolin).)
 
 ### Abstract
 
@@ -21,5 +22,3 @@ conjunction with standard Trefftz discontinuous Galerkin formulations and simple
 and elementwise regularization techniques, these spaces lead to approximations of general
 Helmholtz solutions that are very accurate, stable in computer arithmetic, and effective for large
 frequencies. We also show similar results for the conforming partition of unity method.
-
-<p align="right"><sub>Image by <a href="https://github.com/EmileParolin"><em>Emile Parolin</em></a></sub></p>
