@@ -2,7 +2,7 @@
 
 <img src="ureal.png" width="300" align="right">
 
-This repository contains the code accompanying [this paper]([link]).
+This repository contains the code accompanying [this paper]([https://arxiv.org/pdf/2612.29087]).
 It can be used to reproduce the numerical experiments,
 which use evanescent plane waves to obtain stable and accurate
 Trefftz-DG approximations of Helmholtz solutions, and the corresponding figures.\
